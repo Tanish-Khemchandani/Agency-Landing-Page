@@ -118,7 +118,7 @@ export default function Footer() {
       {/* Bottom bar */}
       <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between pt-6 border-t border-gray-100 dark:border-gray-800 gap-4">
         <p className="text-gray-400 text-xs">
-          Copyright 2025 © agency.ai · All Rights Reserved
+          Copyright © 2026 Tanish Khemchandani · All Rights Reserved
         </p>
         <div className="flex items-center gap-3">
           {socials.map((s) => (
