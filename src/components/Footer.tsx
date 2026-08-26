@@ -133,6 +133,16 @@ export default function Footer() {
           ))}
         </div>
       </div>
+
+      {/* Disclaimer */}
+      <div className="max-w-6xl mx-auto pt-6 mt-2 border-t border-gray-100 dark:border-gray-800">
+        <p className="text-gray-400 dark:text-gray-500 text-xs text-center leading-relaxed">
+          This website was built by{' '}
+          <span className="font-medium text-gray-500 dark:text-gray-400">Tanish Khemchandani</span>{' '}
+          for practice and skill-demonstration purposes only. "Agency.ai" is a fictional brand and is not
+          officially affiliated with, endorsed by, or representative of any real company or agency.
+        </p>
+      </div>
     </footer>
   )
 }

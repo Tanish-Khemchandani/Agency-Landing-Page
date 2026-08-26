@@ -59,12 +59,12 @@ export default function Services() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 items-stretch">
           {services.map((s) => (
-            <div key={s.title} className={`reveal ${s.delay}`}>
+            <div key={s.title} className={`reveal ${s.delay} h-full`}>
               <button
                 onClick={() => setSelectedService(s.title)}
-                className={`card-hover rounded-2xl p-6 flex gap-4 w-full cursor-pointer transition-all duration-300 text-left ${selectedService === s.title ? 'service-card-active' : 'border border-gray-100 dark:border-gray-700 bg-white dark:bg-gray-800 hover:border-indigo-200 dark:hover:border-indigo-800'}`}
+                className={`card-hover rounded-2xl p-6 flex gap-4 w-full h-full cursor-pointer transition-all duration-300 text-left ${selectedService === s.title ? 'service-card-active' : 'border border-gray-100 dark:border-gray-700 bg-white dark:bg-gray-800 hover:border-indigo-200 dark:hover:border-indigo-800'}`}
               >
                 <div className={`w-16 h-16 rounded-xl flex items-center justify-center shrink-0 transition-all duration-300 ${selectedService === s.title ? 'bg-indigo-100' : 'bg-gray-50 dark:bg-gray-700'}`}>
                   {s.icon}
